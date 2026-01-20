@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SAASIFY - SaaS Homepage</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background-color: #0b1c2d;
+    min-height: 100vh;
+}
+
+/* Header */
+.header-center {
+    text-align: center;   
+    padding: 25px 0 15px;
+    background: #0f2a44;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+.header-center h1 {
+    font-size: 34px;
+    font-weight: 900;
+    text-transform: uppercase;
+    color: #4fc3ff;
+}
+
+.header-center p {
+    font-size: 14px;
+    color: #b6c6d8;
+}
+
+.student-info {
+    font-size: 13px;
+    margin-top: 6px;
+    color: #d1e2f0;
+}
+
+/* Navbar */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #0a2238;
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 12px 0;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.4);
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #7dd3fc;
+    font-weight: 600;
+}
+
+.navbar a:hover {
+    color: #38bdf8;
+}
+
+/* Hero */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 70px 20px;
+    gap: 40px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.hero-text {
+    max-width: 520px;
+}
+
+.hero-text h2 {
+    font-size: 38px;
+    color: #e0f2fe;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 16px;
+    color: #cbd5e1;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.hero-text button {
+    padding: 14px 32px;
+    background: #1d4ed8;
+    color: #ffffff;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.hero-text button:hover {
+    background: #2563eb;
+}
+
+/* Hero Card */
+.hero-card {
+    width: 320px;
+    padding: 30px;
+    background: linear-gradient(135deg, #1e3a5f, #0f2a44);
+    border-radius: 20px;
+    color: #ffffff;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+}
+
+.hero-card h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.hero-card p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Features */
+.features-section {
+    background: #0f2a44;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.features-title {
+    font-size: 28px;
+    color: #7dd3fc;
+    margin-bottom: 40px;
+    font-weight: 700;
+}
+
+.features-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.feature-card {
+    width: 240px;
+    background: #163a5f;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.4);
+}
+
+.feature-card h3 {
+    color: #e0f2fe;
+    margin: 10px 0;
+}
+
+.feature-card p {
+    font-size: 14px;
+    color: #cbd5e1;
+}
+
+.feature-icon {
+    font-size: 26px;
+}
+
+/* CTA */
+.cta-section {
+    background: #0a2238;
+    color: #ffffff;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.cta-section h2 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.cta-section p {
+    font-size: 16px;
+    margin-bottom: 25px;
+    color: #cbd5e1;
+}
+
+.cta-section button {
+    padding: 14px 30px;
+    background: #38bdf8;
+    color: #0b1c2d;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.cta-section button:hover {
+    background: #7dd3fc;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero h2 {
+        font-size: 30px;
+    }
+    .hero {
+        padding: 50px 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="header-center">
+    <h1>SAASIFY</h1>
+    <p>(Software as a Service)</p>
+    <div class="student-info">
+        Name : Oviyasri.T | Roll No : 7376242AL163
+    </div>
+</div>
+
+<div class="navbar">
+    <a href="#">Home</a>
+    <a href="#">Services</a>
+    <a href="#">Cloud</a>
+    <a href="#">Contact</a>
+</div>
+
+<div class="hero">
+    <div class="hero-text">
+        <h2>Smart SaaS & Cloud Solutions</h2>
+        <p>
+            SaaS delivers software through the internet using a subscription model.
+            It reduces cost, improves scalability, and removes installation needs.
+            Popular SaaS tools include CRM, collaboration, and cloud platforms.
+        </p>
+        <a href="https://www.geeksforgeeks.org/software-engineering/software-as-a-service-saas/" target="_blank">
+            <button>Explore SaaS</button>
+        </a>
+    </div>
+
+    <div class="hero-card">
+        <h3>Why SaaS?</h3>
+        <p>
+            ✔ No installation<br>
+            ✔ Cost effective<br>
+            ✔ Scalable & secure<br>
+            ✔ Accessible anywhere
+        </p>
+    </div>
+</div>
+
+<div class="features-section">
+    <h2 class="features-title">Why Choose SAASIFY?</h2>
+    <div class="features-cards">
+        <div class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3>Fast</h3>
+            <p>Optimized performance.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">🔒</div>
+            <h3>Secure</h3>
+            <p>Protected cloud data.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">🎨</div>
+            <h3>Modern</h3>
+            <p>Clean UI design.</p>
+        </div>
+    </div>
+</div>
+
+<div class="cta-section">
+    <h2>Get Started Today</h2>
+    <p>Build faster using modern SaaS solutions.</p>
+    <button>Create Free Account</button>
+</div>
+
+</body>
+</html>
